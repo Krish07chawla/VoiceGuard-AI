@@ -1,0 +1,18 @@
+from playwright.sync_api import sync_playwright
+import json
+from pathlib import Path
+with sync_playwright() as p:
+    b=p.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox','--disable-dev-shm-usage'])
+    page=b.new_page(viewport={'width':1200,'height':900})
+    page.on('pageerror',lambda e:print('PAGE ERROR',e))
+    page.goto('http://127.0.0.1:8765/',wait_until='networkidle')
+    print('page',page.title(),flush=True)
+    got=page.evaluate("""async()=>{let m=await voiceguardCore.load(),x=new Float32Array(await (await fetch('parity-input.bin')).arrayBuffer()),f=voiceguardCore.feature(x,m.flt);return {score:await voiceguardCore.score(m,f),vector:Array.from(f.vector),image:Array.from(f.image)}}""")
+    ref=json.loads(Path('browser/parity-result.json').read_text())
+    print('score parity',got['score'],ref['score'],'vector max error',max(abs(a-b) for a,b in zip(got['vector'],ref['vector'])),'image max error',max(abs(a-b) for a,b in zip(got['image'],ref['image'])),flush=True)
+    assert abs(got['score']-ref['score'])<.005
+    got=page.evaluate("""async()=>{let x=new Float32Array(await (await fetch('parity-input.bin')).arrayBuffer());let result=await voiceguardCore.compare(x,x);return {similarity:result.cosine_similarity,assessment:result.speaker_assessment}}""")
+    print('ECAPA browser',got,flush=True);assert got['similarity']>.999
+    page.get_by_text('Model benchmark',exact=True).click();page.wait_for_selector('text=Held-out benchmark')
+    print('dashboard pass',flush=True)
+    b.close()

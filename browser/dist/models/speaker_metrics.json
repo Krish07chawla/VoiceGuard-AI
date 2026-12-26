@@ -1,0 +1,26 @@
+{
+  "status": "measured",
+  "model": "speechbrain/spkrec-ecapa-voxceleb",
+  "revision": "0f99f2d0ebe89ac095bcc5903c4dd8f72b367286",
+  "dev": {
+    "speakers": 100,
+    "recordings": 222,
+    "pairs": 288,
+    "eer_approx": 0.00347222222222221
+  },
+  "test": {
+    "speakers": 100,
+    "recordings": 228,
+    "pairs": 312,
+    "roc_auc": 0.9763313609467456,
+    "balanced_accuracy_at_dev_eer_threshold": 0.967948717948718,
+    "accuracy_at_dev_eer_threshold": 0.967948717948718,
+    "eer_approx": 0.03846153846153849,
+    "false_match_at_strict_threshold": 0.02564102564102564,
+    "true_match_at_strict_threshold": 0.9615384615384616
+  },
+  "dev_eer_threshold": 0.3343936800956726,
+  "match_threshold": 0.3343936800956726,
+  "different_threshold": 0.3343936800956726,
+  "limitation": "Sampled genuine speech pairs from ASVspoof 5 dev/eval archive prefixes; correlated pairs; not a full SASV benchmark."
+}

@@ -1,0 +1,11 @@
+{
+  "selected": "ensemble",
+  "calibration": {
+    "slope": 1.9950473756987377,
+    "intercept": 0.6560614015173467,
+    "distribution": "equal source/class weight; not a real-world prevalence probability"
+  },
+  "genuine_max_synthetic_score": 0.03910757291984483,
+  "synthetic_min_synthetic_score": 0.8,
+  "preprocessing": "v2-mel-linear-mfcc-16k-4s-512-320-64"
+}

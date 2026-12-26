@@ -1,0 +1,22 @@
+{
+  "version": 3,
+  "selected": "Ishiki 86.8M INT8",
+  "calibration": {
+    "slope": 0.9577404216533324,
+    "intercept": -8.878715999863175
+  },
+  "slope": 0.9577404216533324,
+  "intercept": -8.878715999863175,
+  "genuine_max_synthetic": 0.2,
+  "synthetic_min_synthetic": 0.8,
+  "window_samples": 64600,
+  "fit_count": 202,
+  "partition": "Speaker-disjoint ASVspoof 5 dev subset; published checkpoint may overlap dev; evaluation subset not used.",
+  "aggregation": "median raw score over full overlapping windows; strong synthetic window vetoes a genuine decision",
+  "asset": {
+    "bytes": 112343148,
+    "parts": 14,
+    "sha256": "6e70313758d20d508591e66bfd02802196faecd7dfbf6fd61a68bae969751968"
+  },
+  "model_revision": "e318dc00cb9f4595dc688e54b1d276eee927bc79"
+}

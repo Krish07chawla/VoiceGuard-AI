@@ -1,0 +1,15 @@
+{
+  "framework": null,
+  "outputDirectory": "browser/dist",
+  "buildCommand": "echo 'Prebuilt VoiceGuard static website'",
+  "headers": [
+    { "source": "/(.*)", "headers": [
+      {"key": "X-Content-Type-Options", "value": "nosniff"},
+      {"key": "Referrer-Policy", "value": "no-referrer"},
+      {"key": "Permissions-Policy", "value": "microphone=(self), camera=(), geolocation=()"}
+    ] },
+    { "source": "/vendor/ort-wasm-simd-threaded.wasm", "headers": [
+      {"key": "Content-Type", "value": "application/wasm"}
+    ] }
+  ]
+}

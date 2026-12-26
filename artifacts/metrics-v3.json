@@ -1,0 +1,131 @@
+{
+  "status": "measured",
+  "version": "3.0.0",
+  "model": "Ishiki 86.8M INT8 (pretrained) + VoiceGuard calibration",
+  "calibration": {
+    "version": 3,
+    "selected": "Ishiki 86.8M INT8",
+    "calibration": {
+      "slope": 0.9577404216533324,
+      "intercept": -8.878715999863175
+    },
+    "slope": 0.9577404216533324,
+    "intercept": -8.878715999863175,
+    "genuine_max_synthetic": 0.2,
+    "synthetic_min_synthetic": 0.8,
+    "window_samples": 64600,
+    "fit_count": 202,
+    "partition": "Speaker-disjoint ASVspoof 5 dev subset; published checkpoint may overlap dev; evaluation subset not used.",
+    "aggregation": "median raw score over full overlapping windows; strong synthetic window vetoes a genuine decision",
+    "asset": {
+      "bytes": 112343148,
+      "parts": 14,
+      "sha256": "6e70313758d20d508591e66bfd02802196faecd7dfbf6fd61a68bae969751968"
+    },
+    "model_revision": "e318dc00cb9f4595dc688e54b1d276eee927bc79"
+  },
+  "fresh_asv5": {
+    "n": 400,
+    "real": 200,
+    "fake": 200,
+    "balanced_accuracy": 0.9275,
+    "roc_auc": 0.9902249999999999,
+    "eer_approx": 0.044999999999999984,
+    "fake_recall": 0.87,
+    "real_recall": 0.985,
+    "quality_rejected": 0,
+    "coverage": 0.905,
+    "fake_passed": 0.03,
+    "real_flagged": 0.015,
+    "fake_pass_count": 6,
+    "real_flag_count": 3,
+    "real_correct_conclusive": 190,
+    "fake_correct_conclusive": 163,
+    "inconclusive": 38,
+    "confusion_binary": {
+      "tn": 197,
+      "fp": 3,
+      "fn": 26,
+      "tp": 174
+    }
+  },
+  "v2_same_400": {
+    "n": 400,
+    "real": 200,
+    "fake": 200,
+    "balanced_accuracy": 0.61,
+    "roc_auc": 0.67655,
+    "eer_approx": 0.41,
+    "fake_recall": 0.425,
+    "real_recall": 0.795,
+    "quality_rejected": 0,
+    "coverage": 0.345,
+    "fake_passed": 0.075,
+    "real_flagged": 0.09,
+    "fake_pass_count": 15,
+    "real_flag_count": 18,
+    "real_correct_conclusive": 51,
+    "fake_correct_conclusive": 54,
+    "inconclusive": 262,
+    "confusion_binary": {
+      "tn": 159,
+      "fp": 41,
+      "fn": 115,
+      "tp": 85
+    }
+  },
+  "scope": "400 randomly sampled recordings, 200 each class, from a 256 MiB complete-file prefix of ASVspoof 5 eval archive E_ac; seed 29126. Limited subset, not full ASVspoof 5 or production-world performance. No evaluation audio used for calibration.",
+  "indic_pilot": {
+    "Hindi": {
+      "n": 80,
+      "real": 40,
+      "fake": 40,
+      "balanced_accuracy": 0.8125,
+      "roc_auc": 0.9931249999999999,
+      "eer_approx": 0.050000000000000044,
+      "fake_recall": 0.625,
+      "real_recall": 1.0,
+      "quality_rejected": 0,
+      "coverage": 0.8125,
+      "fake_passed": 0.2,
+      "real_flagged": 0.0,
+      "fake_pass_count": 8,
+      "real_flag_count": 0,
+      "real_correct_conclusive": 40,
+      "fake_correct_conclusive": 17,
+      "inconclusive": 15,
+      "confusion_binary": {
+        "tn": 40,
+        "fp": 0,
+        "fn": 15,
+        "tp": 25
+      }
+    },
+    "Punjabi": {
+      "n": 80,
+      "real": 40,
+      "fake": 40,
+      "balanced_accuracy": 0.7625,
+      "roc_auc": 1.0,
+      "eer_approx": 0.0,
+      "fake_recall": 0.525,
+      "real_recall": 1.0,
+      "quality_rejected": 1,
+      "coverage": 0.8125,
+      "fake_passed": 0.25,
+      "real_flagged": 0.0,
+      "fake_pass_count": 10,
+      "real_flag_count": 0,
+      "real_correct_conclusive": 39,
+      "fake_correct_conclusive": 16,
+      "inconclusive": 14,
+      "confusion_binary": {
+        "tn": 40,
+        "fp": 0,
+        "fn": 19,
+        "tp": 21
+      }
+    }
+  },
+  "indic_limitation": "Separate-source pilot: genuine FLEURS test, synthetic IndicSynth sampled rows; sources/recording conditions differ, non-commercial IndicSynth; results not language-specific production accuracy."
+}

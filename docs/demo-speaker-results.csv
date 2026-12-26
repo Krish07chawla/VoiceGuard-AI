@@ -1,0 +1,7 @@
+"Rank","Filename","Cosine similarity","Assessment","Detail"
+"1","candidate-05.m4a","0.832834","Likely match",""
+"2","candidate-03.mp3","0.798376","Likely match",""
+"3","candidate-04.mp3","0.094441","Below match cutoff",""
+"4","candidate-01.wav","0.088029","Below match cutoff",""
+"5","candidate-02.m4a","0.083311","Below match cutoff",""
+"","silence.wav","","Skipped: Too quiet or mostly silent","Too quiet or mostly silent"

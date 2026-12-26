@@ -1,0 +1,11 @@
+VoiceGuard AI: custom Random Forest and SpectralCNN, trained on ASVspoof 2019 LA and sampled ASVspoof 5.
+ASVspoof 2019: https://www.asvspoof.org/index2019.html
+ASVspoof 5: https://www.asvspoof.org/
+SCDF external test: https://huggingface.co/datasets/SpeechAntiSpoofingBenchmarks/SCDF
+ECAPA-TDNN speaker embedding: SpeechBrain, speechbrain/spkrec-ecapa-voxceleb, revision 0f99f2d0ebe89ac095bcc5903c4dd8f72b367286 (Apache-2.0).
+ONNX Runtime Web 1.22.0: https://github.com/microsoft/onnxruntime (MIT).
+No raw corpus recordings are distributed by this site.
+VoiceGuard v3 deployment: Ishiki Labs ishiki-deepfake-0.5 compact 86.8M, revision e318dc00cb9f4595dc688e54b1d276eee927bc79, MIT (pretrained). ONNX conversion, INT8 quantization, and calibration added in this project.
+FLEURS genuine speech (CC BY 4.0): https://huggingface.co/datasets/google/fleurs
+IndicSynth fake-only pilot recordings (CC BY-NC 4.0): https://huggingface.co/datasets/vdivyasharma/IndicSynth
+IndicSynth audio was used for separate non-commercial research evaluation, not training, and is not distributed.

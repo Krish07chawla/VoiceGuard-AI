@@ -1,0 +1,37 @@
+{
+  "match": "Speaker match results\nExport CSV\nHighest-scoring candidate: candidate-05.m4a\n\nProcessed 6 of 6 · 2 likely matches · 1 skipped. Highest cosine similarity: 0.833.\n\nRANK\tRECORDING\tCOSINE SIMILARITY (−1 TO 1)\tASSESSMENT\tPLAYBACK\n1\tcandidate-05.m4a\t0.833\tLikely match\tListen\n2\tcandidate-03.mp3\t0.798\tLikely match\tListen\n3\tcandidate-04.mp3\t0.094\tBelow match cutoff\tListen\n4\tcandidate-01.wav\t0.088\tBelow match cutoff\tListen\n5\tcandidate-02.m4a\t0.083\tBelow match cutoff\tListen\n—\tsilence.wav\t—\tSkipped: Too quiet or mostly silent\t\n\nThe cutoff comes from pairwise model evaluation; it is not calibrated for a 50-way identity search. A high score can also occur with cloned or replayed speech. Results are not proof of identity or authenticity. Use only recordings you have permission to compare.",
+  "csv": "voiceguard-speaker-matches.csv",
+  "capacity": {
+    "count": "50 / 50 recordings selected.",
+    "error": "A maximum of 50 questioned recordings is allowed. Remove files or select a smaller group."
+  },
+  "stop": "Stopped. 3 of 50 candidates processed. Pairwise cutoff: 0.334.",
+  "speaker-A-reference.wav": {
+    "result": "ASSESSMENT\nLikely genuine\nModel: Ishiki 86.8M · INT8 / VoiceGuard v3\nGenuine score\n100.0%\nSynthetic score\n0.0%\nDuration\n5.86 s\nActive frames\n73.6%\nClipping\n0.0%\nQuality\nBasic checks passed\nAnalyzed windows\n2\nSynthetic evidence range\n0.0%–0.0%\nDetection is a screening aid, not proof of human origin or identity. Scores reflect model evidence, not verified probability in the real world.",
+    "error": ""
+  },
+  "pdf": "voiceguard-report.pdf",
+  "muse-ai-test.mp3": {
+    "result": "ASSESSMENT\nLikely genuine\nModel: Ishiki 86.8M · INT8 / VoiceGuard v3\nGenuine score\n99.9%\nSynthetic score\n0.1%\nDuration\n17.80 s\nActive frames\n70.1%\nClipping\n0.0%\nQuality\nBasic checks passed\nAnalyzed windows\n8\nSynthetic evidence range\n0.0%–0.5%\nDetection is a screening aid, not proof of human origin or identity. Scores reflect model evidence, not verified probability in the real world.",
+    "error": ""
+  },
+  "candidate-05.m4a": {
+    "result": "ASSESSMENT\nLikely genuine\nModel: Ishiki 86.8M · INT8 / VoiceGuard v3\nGenuine score\n100.0%\nSynthetic score\n0.0%\nDuration\n7.00 s\nActive frames\n76.3%\nClipping\n0.0%\nQuality\nBasic checks passed\nAnalyzed windows\n3\nSynthetic evidence range\n0.0%–0.0%\nDetection is a screening aid, not proof of human origin or identity. Scores reflect model evidence, not verified probability in the real world.",
+    "error": ""
+  },
+  "silence.wav": {
+    "result": "ASSESSMENT\nInsufficient audio quality\nModel: Ishiki 86.8M · INT8 / VoiceGuard v3\nGenuine score\n—\nSynthetic score\n—\nDuration\n3.00 s\nActive frames\n0.0%\nClipping\n0.0%\nQuality\nInsufficient\nToo quiet or mostly silent\nDetection is a screening aid, not proof of human origin or identity. Scores reflect model evidence, not verified probability in the real world.",
+    "error": ""
+  },
+  "hindi-fleurs.wav": {
+    "result": "ASSESSMENT\nLikely genuine\nModel: Ishiki 86.8M · INT8 / VoiceGuard v3\nGenuine score\n100.0%\nSynthetic score\n0.0%\nDuration\n12.24 s\nActive frames\n90.7%\nClipping\n0.0%\nQuality\nBasic checks passed\nAnalyzed windows\n6\nSynthetic evidence range\n0.0%–0.1%\nDetection is a screening aid, not proof of human origin or identity. Scores reflect model evidence, not verified probability in the real world.",
+    "error": ""
+  },
+  "punjabi-fleurs.wav": {
+    "result": "ASSESSMENT\nLikely genuine\nModel: Ishiki 86.8M · INT8 / VoiceGuard v3\nGenuine score\n99.9%\nSynthetic score\n0.1%\nDuration\n17.64 s\nActive frames\n60.1%\nClipping\n0.3%\nQuality\nBasic checks passed\nAnalyzed windows\n8\nSynthetic evidence range\n0.0%–0.4%\nDetection is a screening aid, not proof of human origin or identity. Scores reflect model evidence, not verified probability in the real world.",
+    "error": ""
+  },
+  "microphone": "ASSESSMENT\nLikely genuine\nModel: Ishiki 86.8M · INT8 / VoiceGuard v3\nGenuine score\n99.9%\nSynthetic score\n0.1%\nDuration\n7.44 s\nActive frames\n63.4%\nClipping\n0.0%\nQuality\nBasic checks passed\nAnalyzed windows\n3\nSynthetic evidence range\n0.0%–0.1%\nDetection is a screening aid, not proof of human origin or identity. Scores reflect model evidence, not verified probability in the real world.",
+  "streaming": "Window 1 · Likely genuine · Synthetic score 0.1%",
+  "scam": "Potential indicators\nUrgency or pressure\nMoney or transfer\nCredential request\nSuggested action\nCall the person using an independently known number.\nNever share OTPs or passwords.\nDo not send money until the request has been independently verified.\n\nTranscript indicators are not fraud probabilities. No data sent externally."
+}

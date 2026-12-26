@@ -1,0 +1,46 @@
+{
+  "source": "asv5",
+  "split": "train",
+  "recordings": 13622,
+  "class_counts": {
+    "1": 10183,
+    "0": 3439
+  },
+  "transform_counts": {
+    "3": 3345,
+    "2": 3425,
+    "0": 3360,
+    "1": 3492
+  },
+  "chunks": [
+    "chunk-0000.npz",
+    "chunk-0001.npz",
+    "chunk-0002.npz",
+    "chunk-0003.npz",
+    "chunk-0004.npz",
+    "chunk-0005.npz",
+    "chunk-0006.npz",
+    "chunk-0007.npz",
+    "chunk-0008.npz",
+    "chunk-0009.npz",
+    "chunk-0010.npz",
+    "chunk-0011.npz",
+    "chunk-0012.npz",
+    "chunk-0013.npz",
+    "chunk-0014.npz",
+    "chunk-0015.npz",
+    "chunk-0016.npz",
+    "chunk-0017.npz",
+    "chunk-0018.npz",
+    "chunk-0019.npz",
+    "chunk-0020.npz",
+    "chunk-0021.npz",
+    "chunk-0022.npz",
+    "chunk-0023.npz",
+    "chunk-0024.npz",
+    "chunk-0025.npz",
+    "chunk-0026.npz"
+  ],
+  "preprocessing": "v2-mel-linear-mfcc-16k-4s-512-320-64",
+  "note": "Channel-augmented training variants only; not unique utterances or real codecs."
+}

@@ -1,0 +1,38 @@
+{
+  "source": "asv5",
+  "split": "dev",
+  "preprocessing": "v2-mel-linear-mfcc-16k-4s-512-320-64",
+  "recordings": 1916,
+  "class_counts": {
+    "1": 1460,
+    "0": 456
+  },
+  "attacks": {
+    "A11": 174,
+    "A16": 183,
+    "A15": 168,
+    "A12": 164,
+    "A09": 205,
+    "A14": 192,
+    "bonafide": 456,
+    "A10": 172,
+    "A13": 202
+  },
+  "speakers": 532,
+  "files": [
+    {
+      "name": "asv5-dev-aa.partial.tar",
+      "bytes": 268435456
+    }
+  ],
+  "chunks": [
+    "chunk-0000.npz",
+    "chunk-0001.npz",
+    "chunk-0002.npz",
+    "chunk-0003.npz"
+  ],
+  "decode_errors": 0,
+  "error_examples": [],
+  "sampling": "all complete records in supplied files",
+  "seconds": 2.22
+}

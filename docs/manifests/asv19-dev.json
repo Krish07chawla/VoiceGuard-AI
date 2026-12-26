@@ -1,0 +1,44 @@
+{
+  "source": "asv19",
+  "split": "dev",
+  "preprocessing": "v2-mel-linear-mfcc-16k-4s-512-320-64",
+  "recordings": 5997,
+  "class_counts": {
+    "0": 615,
+    "1": 5382
+  },
+  "attacks": {
+    "-": 615,
+    "A01": 897,
+    "A02": 897,
+    "A03": 897,
+    "A04": 897,
+    "A05": 897,
+    "A06": 897
+  },
+  "speakers": 20,
+  "files": [
+    {
+      "name": "asv19-dev.parquet",
+      "bytes": 1575535827
+    }
+  ],
+  "chunks": [
+    "chunk-0000.npz",
+    "chunk-0001.npz",
+    "chunk-0002.npz",
+    "chunk-0003.npz",
+    "chunk-0004.npz",
+    "chunk-0005.npz",
+    "chunk-0006.npz",
+    "chunk-0007.npz",
+    "chunk-0008.npz",
+    "chunk-0009.npz",
+    "chunk-0010.npz",
+    "chunk-0011.npz"
+  ],
+  "decode_errors": 0,
+  "error_examples": [],
+  "sampling": "official split; stratified by label and attack",
+  "seconds": 4.06
+}

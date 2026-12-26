@@ -1,0 +1,14 @@
+{
+  "status": "measured",
+  "samples": 300,
+  "source": "First 150 genuine and 150 spoof clips from held-out ASVspoof 5 eval archive prefix",
+  "aasist_l": {
+    "roc_auc": 0.7306444444444444,
+    "balanced_accuracy": 0.56
+  },
+  "custom_ensemble": {
+    "roc_auc": 0.7101333333333333,
+    "balanced_accuracy": 0.6233333333333333
+  },
+  "limitation": "Small order-dependent subset; AASIST-L weights pretrained on ASVspoof 2019; neither chosen on this test."
+}

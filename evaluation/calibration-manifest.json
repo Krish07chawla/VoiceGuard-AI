@@ -1,0 +1,1416 @@
+[
+  {
+    "fname": "dev-1.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_4137",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-2.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_3270",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-3.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_1821",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-4.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_5447",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-6.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_4724",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-7.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_2292",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-8.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_3206",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-9.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_0352",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-10.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_4861",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-12.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_5064",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-13.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_4719",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-14.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_5057",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-16.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_5113",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-20.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_3845",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-23.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_0956",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-24.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_4356",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-28.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_5066",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-29.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_3075",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-31.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_3927",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-32.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_3437",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-33.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_2541",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-35.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_1896",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-36.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_4789",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-38.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_4508",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-41.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_4297",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-42.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_4423",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-43.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_1741",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-44.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_1873",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-45.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_4297",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-48.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_3473",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-49.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_5274",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-50.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_5367",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-51.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_0254",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-52.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_3211",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-53.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_0123",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-56.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_2300",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-58.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_1729",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-62.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_2648",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-63.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_1153",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-64.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_3361",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-65.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_1062",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-68.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_5011",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-69.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_1418",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-71.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_2929",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-72.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_5377",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-75.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_2835",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-77.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_3061",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-79.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_2884",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-87.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_3927",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-88.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_0321",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-89.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_3778",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-90.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_4470",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-94.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_2419",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-99.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_4712",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-102.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_0590",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-106.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_5037",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-107.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_3337",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-109.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_0154",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-110.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_4137",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-111.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_5011",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-112.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_2000",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-114.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_0321",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-116.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_2494",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-118.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_3473",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-120.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_0321",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-129.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_2366",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-130.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_0301",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-133.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_3674",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-134.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_0090",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-135.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_3270",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-136.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_4029",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-137.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_3845",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-138.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_0906",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-139.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_3948",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-146.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_1424",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-147.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_0244",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-148.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_2159",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-149.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_2345",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-150.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_2740",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-151.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_1896",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-152.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_4789",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-153.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_3278",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-156.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_5037",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-157.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_3337",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-160.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_3075",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-162.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_1327",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-163.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_3593",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-164.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_2000",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-165.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_4856",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-167.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_1708",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-169.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_3590",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-171.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_1331",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-172.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_2050",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-174.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_4366",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-178.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_0461",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-179.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_0936",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-182.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_3983",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-183.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_0637",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-186.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_0913",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-187.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_5292",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-188.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_3948",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-190.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_1483",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-192.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_4110",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-193.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_1217",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-197.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_0902",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-198.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_0496",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-199.pcm",
+    "label": "bonafide",
+    "attack": "bonafide",
+    "speaker": "D_5143",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-200.pcm",
+    "label": "spoof",
+    "attack": "A11",
+    "speaker": "D_3983",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-201.pcm",
+    "label": "spoof",
+    "attack": "A12",
+    "speaker": "D_0620",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-202.pcm",
+    "label": "spoof",
+    "attack": "A15",
+    "speaker": "D_4006",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-205.pcm",
+    "label": "spoof",
+    "attack": "A10",
+    "speaker": "D_0323",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-207.pcm",
+    "label": "spoof",
+    "attack": "A14",
+    "speaker": "D_5292",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-208.pcm",
+    "label": "spoof",
+    "attack": "A16",
+    "speaker": "D_4619",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-209.pcm",
+    "label": "spoof",
+    "attack": "A13",
+    "speaker": "D_5347",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-211.pcm",
+    "label": "spoof",
+    "attack": "A12",
+    "speaker": "D_1741",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-212.pcm",
+    "label": "spoof",
+    "attack": "A14",
+    "speaker": "D_1341",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-214.pcm",
+    "label": "spoof",
+    "attack": "A09",
+    "speaker": "D_0358",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-215.pcm",
+    "label": "spoof",
+    "attack": "A13",
+    "speaker": "D_2288",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-216.pcm",
+    "label": "spoof",
+    "attack": "A16",
+    "speaker": "D_4356",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-217.pcm",
+    "label": "spoof",
+    "attack": "A11",
+    "speaker": "D_1741",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-218.pcm",
+    "label": "spoof",
+    "attack": "A11",
+    "speaker": "D_4237",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-219.pcm",
+    "label": "spoof",
+    "attack": "A13",
+    "speaker": "D_5462",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-222.pcm",
+    "label": "spoof",
+    "attack": "A14",
+    "speaker": "D_3406",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-224.pcm",
+    "label": "spoof",
+    "attack": "A16",
+    "speaker": "D_5052",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-228.pcm",
+    "label": "spoof",
+    "attack": "A14",
+    "speaker": "D_5169",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-229.pcm",
+    "label": "spoof",
+    "attack": "A10",
+    "speaker": "D_5397",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-230.pcm",
+    "label": "spoof",
+    "attack": "A09",
+    "speaker": "D_5057",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-232.pcm",
+    "label": "spoof",
+    "attack": "A10",
+    "speaker": "D_1896",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-234.pcm",
+    "label": "spoof",
+    "attack": "A14",
+    "speaker": "D_2561",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-235.pcm",
+    "label": "spoof",
+    "attack": "A12",
+    "speaker": "D_3593",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-236.pcm",
+    "label": "spoof",
+    "attack": "A16",
+    "speaker": "D_0090",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-242.pcm",
+    "label": "spoof",
+    "attack": "A11",
+    "speaker": "D_4674",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-243.pcm",
+    "label": "spoof",
+    "attack": "A13",
+    "speaker": "D_4461",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-248.pcm",
+    "label": "spoof",
+    "attack": "A09",
+    "speaker": "D_4081",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-249.pcm",
+    "label": "spoof",
+    "attack": "A12",
+    "speaker": "D_3457",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-250.pcm",
+    "label": "spoof",
+    "attack": "A14",
+    "speaker": "D_3276",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-251.pcm",
+    "label": "spoof",
+    "attack": "A14",
+    "speaker": "D_1333",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-252.pcm",
+    "label": "spoof",
+    "attack": "A16",
+    "speaker": "D_2592",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-259.pcm",
+    "label": "spoof",
+    "attack": "A14",
+    "speaker": "D_0486",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-260.pcm",
+    "label": "spoof",
+    "attack": "A14",
+    "speaker": "D_4069",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-261.pcm",
+    "label": "spoof",
+    "attack": "A15",
+    "speaker": "D_0461",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-262.pcm",
+    "label": "spoof",
+    "attack": "A11",
+    "speaker": "D_3740",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-272.pcm",
+    "label": "spoof",
+    "attack": "A09",
+    "speaker": "D_0461",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-275.pcm",
+    "label": "spoof",
+    "attack": "A13",
+    "speaker": "D_2218",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-279.pcm",
+    "label": "spoof",
+    "attack": "A12",
+    "speaker": "D_1261",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-280.pcm",
+    "label": "spoof",
+    "attack": "A13",
+    "speaker": "D_2619",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-282.pcm",
+    "label": "spoof",
+    "attack": "A11",
+    "speaker": "D_2835",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-283.pcm",
+    "label": "spoof",
+    "attack": "A10",
+    "speaker": "D_0323",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-286.pcm",
+    "label": "spoof",
+    "attack": "A14",
+    "speaker": "D_2050",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-288.pcm",
+    "label": "spoof",
+    "attack": "A13",
+    "speaker": "D_2218",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-289.pcm",
+    "label": "spoof",
+    "attack": "A15",
+    "speaker": "D_0323",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-293.pcm",
+    "label": "spoof",
+    "attack": "A11",
+    "speaker": "D_5462",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-294.pcm",
+    "label": "spoof",
+    "attack": "A12",
+    "speaker": "D_5035",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-295.pcm",
+    "label": "spoof",
+    "attack": "A15",
+    "speaker": "D_2460",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-298.pcm",
+    "label": "spoof",
+    "attack": "A15",
+    "speaker": "D_0976",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-305.pcm",
+    "label": "spoof",
+    "attack": "A16",
+    "speaker": "D_0496",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-308.pcm",
+    "label": "spoof",
+    "attack": "A09",
+    "speaker": "D_5157",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-309.pcm",
+    "label": "spoof",
+    "attack": "A10",
+    "speaker": "D_4384",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-310.pcm",
+    "label": "spoof",
+    "attack": "A09",
+    "speaker": "D_5222",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-312.pcm",
+    "label": "spoof",
+    "attack": "A09",
+    "speaker": "D_0976",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-313.pcm",
+    "label": "spoof",
+    "attack": "A11",
+    "speaker": "D_1045",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-314.pcm",
+    "label": "spoof",
+    "attack": "A09",
+    "speaker": "D_1331",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-316.pcm",
+    "label": "spoof",
+    "attack": "A09",
+    "speaker": "D_0461",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-318.pcm",
+    "label": "spoof",
+    "attack": "A15",
+    "speaker": "D_2050",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-319.pcm",
+    "label": "spoof",
+    "attack": "A15",
+    "speaker": "D_1667",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-320.pcm",
+    "label": "spoof",
+    "attack": "A12",
+    "speaker": "D_5113",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-323.pcm",
+    "label": "spoof",
+    "attack": "A14",
+    "speaker": "D_3457",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-324.pcm",
+    "label": "spoof",
+    "attack": "A16",
+    "speaker": "D_3689",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-325.pcm",
+    "label": "spoof",
+    "attack": "A09",
+    "speaker": "D_1708",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-330.pcm",
+    "label": "spoof",
+    "attack": "A11",
+    "speaker": "D_0177",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-331.pcm",
+    "label": "spoof",
+    "attack": "A13",
+    "speaker": "D_4081",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-332.pcm",
+    "label": "spoof",
+    "attack": "A13",
+    "speaker": "D_0296",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-343.pcm",
+    "label": "spoof",
+    "attack": "A09",
+    "speaker": "D_3132",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-345.pcm",
+    "label": "spoof",
+    "attack": "A12",
+    "speaker": "D_5283",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-346.pcm",
+    "label": "spoof",
+    "attack": "A15",
+    "speaker": "D_4888",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-349.pcm",
+    "label": "spoof",
+    "attack": "A15",
+    "speaker": "D_2245",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-350.pcm",
+    "label": "spoof",
+    "attack": "A11",
+    "speaker": "D_4653",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-351.pcm",
+    "label": "spoof",
+    "attack": "A10",
+    "speaker": "D_1045",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-352.pcm",
+    "label": "spoof",
+    "attack": "A12",
+    "speaker": "D_3337",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-359.pcm",
+    "label": "spoof",
+    "attack": "A13",
+    "speaker": "D_3983",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-361.pcm",
+    "label": "spoof",
+    "attack": "A14",
+    "speaker": "D_5292",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-365.pcm",
+    "label": "spoof",
+    "attack": "A11",
+    "speaker": "D_0323",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-366.pcm",
+    "label": "spoof",
+    "attack": "A15",
+    "speaker": "D_3473",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-367.pcm",
+    "label": "spoof",
+    "attack": "A11",
+    "speaker": "D_2561",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-369.pcm",
+    "label": "spoof",
+    "attack": "A13",
+    "speaker": "D_3983",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-372.pcm",
+    "label": "spoof",
+    "attack": "A12",
+    "speaker": "D_1217",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-373.pcm",
+    "label": "spoof",
+    "attack": "A12",
+    "speaker": "D_5066",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-374.pcm",
+    "label": "spoof",
+    "attack": "A14",
+    "speaker": "D_3293",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-375.pcm",
+    "label": "spoof",
+    "attack": "A09",
+    "speaker": "D_5222",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-376.pcm",
+    "label": "spoof",
+    "attack": "A16",
+    "speaker": "D_5011",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-379.pcm",
+    "label": "spoof",
+    "attack": "A10",
+    "speaker": "D_4057",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-380.pcm",
+    "label": "spoof",
+    "attack": "A16",
+    "speaker": "D_1341",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-384.pcm",
+    "label": "spoof",
+    "attack": "A12",
+    "speaker": "D_5113",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-386.pcm",
+    "label": "spoof",
+    "attack": "A15",
+    "speaker": "D_3622",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-391.pcm",
+    "label": "spoof",
+    "attack": "A15",
+    "speaker": "D_2684",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-392.pcm",
+    "label": "spoof",
+    "attack": "A09",
+    "speaker": "D_3237",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-393.pcm",
+    "label": "spoof",
+    "attack": "A14",
+    "speaker": "D_2793",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-394.pcm",
+    "label": "spoof",
+    "attack": "A11",
+    "speaker": "D_3732",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-395.pcm",
+    "label": "spoof",
+    "attack": "A12",
+    "speaker": "D_3740",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-396.pcm",
+    "label": "spoof",
+    "attack": "A14",
+    "speaker": "D_5274",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-398.pcm",
+    "label": "spoof",
+    "attack": "A15",
+    "speaker": "D_0182",
+    "partition": "calibration"
+  },
+  {
+    "fname": "dev-399.pcm",
+    "label": "spoof",
+    "attack": "A16",
+    "speaker": "D_1331",
+    "partition": "calibration"
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "source": "asv5",
+  "split": "test",
+  "preprocessing": "v2-mel-linear-mfcc-16k-4s-512-320-64",
+  "recordings": 4352,
+  "class_counts": {
+    "1": 3440,
+    "0": 912
+  },
+  "attacks": {
+    "A24": 214,
+    "A31": 222,
+    "A22": 197,
+    "A20": 206,
+    "A32": 227,
+    "A27": 210,
+    "A29": 234,
+    "A28": 181,
+    "A21": 228,
+    "bonafide": 912,
+    "A19": 182,
+    "A25": 215,
+    "A17": 207,
+    "A23": 225,
+    "A18": 218,
+    "A30": 234,
+    "A26": 240
+  },
+  "speakers": 631,
+  "files": [
+    {
+      "name": "asv5-test-aa.partial.tar",
+      "bytes": 536870912
+    }
+  ],
+  "chunks": [
+    "chunk-0000.npz",
+    "chunk-0001.npz",
+    "chunk-0002.npz",
+    "chunk-0003.npz",
+    "chunk-0004.npz",
+    "chunk-0005.npz",
+    "chunk-0006.npz",
+    "chunk-0007.npz",
+    "chunk-0008.npz"
+  ],
+  "decode_errors": 0,
+  "error_examples": [],
+  "sampling": "all complete records in supplied files",
+  "seconds": 5.81
+}

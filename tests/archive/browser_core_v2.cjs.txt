@@ -1,0 +1,5 @@
+const fs=require('fs'),path=require('path'),{pathToFileURL}=require('url');
+const dir=path.resolve('browser/dist');global.location={href:pathToFileURL(dir+'/').href};global.ort=require(dir+'/vendor/ort.wasm.min.js');
+global.fetch=async f=>{let s=String(f);let p=s.startsWith('file:')?new URL(s):path.resolve(dir,s);try{return new Response(fs.readFileSync(p))}catch(e){return new Response('missing',{status:404})}};
+require(dir+'/browser-api.js');
+(async()=>{let m=await voiceguardCore.load(),buf=fs.readFileSync('browser/parity-input.bin'),x=new Float32Array(buf.buffer,buf.byteOffset,buf.byteLength/4),f=voiceguardCore.feature(x,m.flt),r=JSON.parse(fs.readFileSync('browser/parity-result.json'));let s=await voiceguardCore.score(m,f);console.log('score',s,r.score,'max spectral error',Math.max(...f.image.map((v,i)=>Math.abs(v-r.image[i]))),'max vector error',Math.max(...f.vector.map((v,i)=>Math.abs(v-r.vector[i]))));if(Math.abs(s-r.score)>.005)throw Error('parity failure');let a=await voiceguardCore.speaker(x);console.log('ECAPA WASM embedding',a.length,Math.hypot(...a));if(a.length!==192)throw Error('speaker failure');})().catch(e=>{console.error(e);process.exit(1)});
