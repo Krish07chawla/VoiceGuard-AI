@@ -24,13 +24,13 @@ The website runs its acoustic models locally using WebAssembly and ONNX Runtime.
 
 ## Video demos
 
-Click a preview or video link to open the original MP4 directly. Depending on your browser, it will play or download; open the downloaded file to watch it. Both originals are also in the [media folder](media/).
+Play both videos directly below using GitHub's video player. The original MP4s are also available as downloads in the [media folder](media/).
 
 ### Feature testing video
 
-[![Play the live feature-testing walkthrough](media/feature-testing-preview.jpg)](https://raw.githubusercontent.com/Krish07chawla/VoiceGuard-AI/main/media/feature-testing.mp4)
+https://github.com/user-attachments/assets/ba48294c-b8e9-4adc-b2de-143b37bdc8cd
 
-**[Watch or download the full test video (3:20)](https://raw.githubusercontent.com/Krish07chawla/VoiceGuard-AI/main/media/feature-testing.mp4)** · [Open website](https://voiceguard-ai-o84v.netlify.app/)
+**[Download the original test video (3:20)](https://raw.githubusercontent.com/Krish07chawla/VoiceGuard-AI/main/media/feature-testing.mp4)** · [Open website](https://voiceguard-ai-o84v.netlify.app/)
 
 Recorded against the actual Netlify deployment. The walkthrough shows genuine model results, including a known synthetic recording that the detector misclassified. It covers the speaker-matching workflow, batch capacity, animated progress, file formats, detector reports, Hindi and Punjabi samples, virtual microphone, live screening, scam assessment, benchmarks and mobile layout. It is a captioned screen recording without narration.
 
@@ -56,9 +56,9 @@ Recorded against the actual Netlify deployment. The walkthrough shows genuine mo
 
 ### Problem story video
 
-[<img src="media/problem-story-preview.jpg" width="230" alt="Watch the VoiceGuard AI problem-story video">](https://raw.githubusercontent.com/Krish07chawla/VoiceGuard-AI/main/media/problem-story.mp4)
+https://github.com/user-attachments/assets/3aa3ad0c-0a60-41d8-917c-6613b2677798
 
-**[Watch the problem and use-case video (1:15)](https://raw.githubusercontent.com/Krish07chawla/VoiceGuard-AI/main/media/problem-story.mp4)**
+**[Download the original problem story (1:15)](https://raw.githubusercontent.com/Krish07chawla/VoiceGuard-AI/main/media/problem-story.mp4)** · The embedded version is compressed for GitHub playback.
 
 This illustrative dramatization explains why cloned-voice scams and unfamiliar audio are a problem, and how speaker matching and audio screening could assist a human reviewer. The depicted police investigation, mock app graphics and example confidence scores are fictional: they are **not** actual law-enforcement outcomes or evaluation results. The first video is the evidence of the real implementation.
 
@@ -274,6 +274,6 @@ VoiceGuard-AI/
 
 **VoiceGuard AI — audio evidence, not certainty.**
 
-[Launch the live demo](https://voiceguard-ai-o84v.netlify.app/) · [Watch the testing video](https://raw.githubusercontent.com/Krish07chawla/VoiceGuard-AI/main/media/feature-testing.mp4) · [View the problem story](https://raw.githubusercontent.com/Krish07chawla/VoiceGuard-AI/main/media/problem-story.mp4)
+[Launch the live demo](https://voiceguard-ai-o84v.netlify.app/) · [Watch the testing video](#feature-testing-video) · [View the problem story](#problem-story-video)
 
 </div>
